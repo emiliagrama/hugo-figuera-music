@@ -26,7 +26,7 @@ Production portfolio website built for a professional music producer.
 
 ## Live Demo
 
-(https://www.hugofigueramusic.com/)
+https://www.hugofigueramusic.com/
 
 ## Screenshots
 
